@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://status67.com/sitemap.xml 

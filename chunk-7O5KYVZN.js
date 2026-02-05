@@ -1,0 +1,1 @@
+import{Na as t,O as o}from"./chunk-I2NN4UFX.js";var i=class e{footerVisible=t(!0);showFooter(){this.footerVisible.set(!0)}hideFooter(){this.footerVisible.set(!1)}isFooterVisible(){return this.footerVisible()}static \u0275fac=function(r){return new(r||e)};static \u0275prov=o({token:e,factory:e.\u0275fac,providedIn:"root"})};export{i as a};
